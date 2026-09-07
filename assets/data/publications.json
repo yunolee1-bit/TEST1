@@ -27,11 +27,25 @@
     },
     {
       "year": 2026,
+      "authors": "Jeong HJ, Park HI, Im TR, Im JH, Choi SM, Choi CI, <b>Seo M</b>, Park YJ",
+      "title": "Hydramethylnon induces synergistic toxicity of pyrethroid mixtures in human lung epithelial cells",
+      "venue": "Toxicological Research",
+      "detail": "1-15"
+    },
+    {
+      "year": 2026,
       "authors": "Choi KE, Pae AN, <b>Cho NC</b>",
       "title": "Mechanistic Insights into the Disaggregation of Amyloid-β Fibrils by EPPS via Replica-Exchange Molecular Dynamics Simulations",
       "venue": "Scientific Reports",
       "detail": "16, 13034",
       "doi": "10.1038/s41598-026-42391-5"
+    },
+    {
+      "year": 2026,
+      "authors": "Lee S, Kim H, Kim S, <b>Seo M</b>",
+      "title": "SkinCast: an AI-driven mechanistically interpretable model for predicting skin sensitization of environmentally released consumer product ingredients",
+      "venue": "Environment International",
+      "detail": "110209"
     },
     {
       "year": 2026,
@@ -51,11 +65,39 @@
     },
     {
       "year": 2025,
+      "authors": "Park J, Lee S, Kim S, Kang K, Han S, <b>Seo M</b>",
+      "title": "Development of a Deep Learning-Based Model for Predicting Functions and Applications of Chemicals to Support Safe-by-Design Chemical Products",
+      "venue": "Journal of Environmental Health Sciences",
+      "doi": "10.5668/JEHS.2025.51.2.62"
+    },
+    {
+      "year": 2025,
+      "authors": "Lee S, Park J, Kang K, Han S, Kim S, <b>Seo M</b>",
+      "title": "Development of a Deep Learning-Based Model to Predict KeratinoSensTM Activity for Screening Potential Skin Sensitizers",
+      "venue": "Journal of Environmental Health Sciences"
+    },
+    {
+      "year": 2025,
+      "authors": "Kim J, Lee SJ, Jung D, Kim HY, Lee JI, <b>Seo M</b>, Kim S, Choi J, Yu WJ, Cho H",
+      "title": "Development of a deep neural network model based on high throughput screening data for predicting synergistic estrogenic activity of binary mixtures for consumer products",
+      "venue": "Journal of Hazardous Materials",
+      "detail": "489, 137650",
+      "doi": "10.1016/j.jhazmat.2025.137650"
+    },
+    {
+      "year": 2025,
       "title": "Discovery of CA9–005 as a new carbonic anhydrase 9 inhibitor using a DNA encoded-libraries",
       "authors": "Lee JH, Park SB, Koh B, Kim J, Choi KJ, Im J, Lim B, Kim D, Lee B, Yu S, <b>Cho NC</b>, Kim D, <b>Lee Y</b>, Kim HJ, Kim KY, Heo JN",
       "venue": "Results in Chemistry",
       "detail": "102455",
       "url": "https://www.sciencedirect.com/science/article/pii/S2211715625004382"
+    },
+    {
+      "year": 2025,
+      "authors": "Jeong HJ, Kang YH, Song AY, Park HI, <b>Seo M</b>, Park YJ",
+      "title": "Integrative assessment of mixture toxicity of household chemicals using the toxic unit approach and mode of action",
+      "venue": "Toxicology",
+      "detail": "511, 154060"
     },
     {
       "year": 2025,
@@ -83,6 +125,13 @@
     },
     {
       "year": 2024,
+      "authors": "<b>Seo M</b>, Choi J, Park J, Yu WJ, Kim S",
+      "title": "Computational modeling approaches for developing a synergistic effect prediction model of estrogen agonistic activity",
+      "venue": "Chemosphere",
+      "detail": "349, 140926"
+    },
+    {
+      "year": 2024,
       "title": "Discovery of Antimicrobial Agents Based on Structural and Functional Study of the Klebsiella pneumoniae MazEF Toxin–Antitoxin System",
       "authors": "Jin C, Kang SM, Kim DH, <b>Lee Y</b>, Lee BJ",
       "venue": "Antibiotics",
@@ -91,11 +140,25 @@
     },
     {
       "year": 2024,
+      "authors": "Kim S, Kang K, Kim H, <b>Seo M</b>",
+      "title": "In vitro toxicity screening of fifty complex mixtures in HepG2 cells",
+      "venue": "Toxics",
+      "detail": "12, 126",
+      "doi": "10.3390/toxics12020126"
+    },
+    {
+      "year": 2024,
       "authors": "Cho CH, Sim WJ, <b>Cho NC</b>, Lim W",
       "title": "Structure-based virtual screening of natural compounds in preventing skin senescence: the role of epigallocatechin gallate in protein kinase C alpha-specific inhibition against UV-induced photoaging",
       "venue": "Heliyon",
       "detail": "10, e39933",
       "url": "https://www.sciencedirect.com/science/article/pii/S2405844024159646"
+    },
+    {
+      "year": 2024,
+      "authors": "Lee S, Park J, Kim S, <b>Seo M</b>",
+      "title": "Trend of In Silico Prediction Research Using Adverse Outcome Pathway",
+      "venue": "Journal of Environmental Health Sciences"
     },
     {
       "year": 2024,
@@ -112,6 +175,12 @@
       "venue": "International Journal of Molecular Sciences",
       "detail": "24, 16990",
       "doi": "10.3390/ijms242316990"
+    },
+    {
+      "year": 2023,
+      "authors": "Choi J, Park J, <b>Seo M</b>, Lee YM, Kim S",
+      "title": "Review of Domestic and Foreign Technology Trends for the Development of Exploring Alternative Candidate Algorithms",
+      "venue": "Journal of Environmental Health Sciences"
     },
     {
       "year": 2023,
@@ -139,6 +208,14 @@
     },
     {
       "year": 2022,
+      "authors": "Trinh TX, <b>Seo M</b>, Yoon TH, Kim J",
+      "title": "Developing random forest based QSAR models for predicting the mixture toxicity of TiO2 based nano-mixtures to Daphnia magna",
+      "venue": "NanoImpact",
+      "detail": "25, 100383",
+      "doi": "10.1016/j.impact.2022.100383"
+    },
+    {
+      "year": 2022,
       "title": "Discovery of GSK3β Inhibitors through In Silico Prediction-and-Experiment Cycling Strategy, and Biological Evaluation",
       "authors": "<b>Lee Y</b>, Yoon SB, Hong H, Kim HY, Jung D, Moon BS, Park WK, Lee S, Kwon H, Park J, et al.",
       "venue": "Molecules",
@@ -152,6 +229,15 @@
       "venue": "Journal of Medicinal Chemistry",
       "detail": "65, 386–408",
       "doi": "10.1021/acs.jmedchem.1c01551"
+    },
+    {
+      "year": 2022,
+      "authors": "Kim J, <b>Seo M</b>, Choi J, Na M",
+      "title": "MRA Toolbox v. 1.0: a web-based toolbox for predicting mixture toxicity of chemical substances in chemical products",
+      "venue": "Scientific Reports",
+      "detail": "12, 8880",
+      "doi": "10.1038/s41598-022-13028-0",
+      "note": "공동 제1저자 / Co-first author"
     },
     {
       "year": 2022,
@@ -194,6 +280,14 @@
     },
     {
       "year": 2021,
+      "authors": "Kim S, <b>Seo M</b>, Na M, Kim J",
+      "title": "Investigation on combined inhalation exposure scenarios to biocidal mixtures: biocidal and household chemical products in South Korea",
+      "venue": "Toxics",
+      "detail": "9, 32",
+      "doi": "10.3390/toxics9020032"
+    },
+    {
+      "year": 2021,
       "title": "Novel QSAR Models for Molecular Initiating Event Modeling in Two Intersecting Adverse Outcome Pathways Based Pulmonary Fibrosis Prediction for Biocidal Mixtures",
       "authors": "<b>Seo M</b>, Chae CH, <b>Lee Y</b>, Kim HR, Kim J",
       "venue": "Toxics",
@@ -226,6 +320,13 @@
     },
     {
       "year": 2020,
+      "authors": "Lee S, Hwang S, <b>Seo M</b>, Shin KB, Kim KH, Park GW, Kim JY, Yoo JS, No KT",
+      "title": "BMDMS-NP: A comprehensive ESI-MS/MS spectral library of natural compounds",
+      "venue": "Phytochemistry",
+      "detail": "177, 112427"
+    },
+    {
+      "year": 2020,
       "authors": "Shin JW, Chun KS, Kim DH, Kim SJ, Kim SH, <b>Cho NC</b>, Na HK, Surh YJ",
       "title": "Curcumin induces stabilization of Nrf2 protein through Keap1 cysteine modification",
       "venue": "Biochemical Pharmacology",
@@ -234,11 +335,25 @@
     },
     {
       "year": 2020,
+      "authors": "<b>Seo M</b>, Shin HK, Myung Y, Hwang S, No KT",
+      "title": "Development of natural compound molecular fingerprint (NC-MFP) with the dictionary of natural products (DNP) for natural product-based drug development",
+      "venue": "Journal of Cheminformatics",
+      "detail": "12, 6"
+    },
+    {
+      "year": 2020,
       "title": "In silico screening of GABA aminotransferase inhibitors from the constituents of Valeriana officinalis by molecular docking and molecular dynamics simulation study",
       "authors": "Park JY, <b>Lee Y</b>, Lee HJ, Kwon YS, Chun W",
       "venue": "Journal of Molecular Modeling",
       "detail": "26, 228",
       "doi": "10.1007/s00894-020-04495-1"
+    },
+    {
+      "year": 2020,
+      "authors": "Hwang S, Shin HK, Shin SE, <b>Seo M</b>, Jeon HN, Yim DE, Kim DH, No KT",
+      "title": "PreMetabo: An in silico phase I and II drug metabolism prediction platform",
+      "venue": "Drug Metabolism and Pharmacokinetics",
+      "detail": "35, 361-367"
     },
     {
       "year": 2020,
@@ -271,6 +386,13 @@
       "venue": "Biophysical Journal",
       "detail": "114, 273a",
       "note": "학회 초록 / Conference abstract"
+    },
+    {
+      "year": 2018,
+      "authors": "Shin HK, <b>Seo M</b>, Shin SE, Kim KY, Park JW, No KT",
+      "title": "Meta-analysis of Daphnia magna nanotoxicity experiments in accordance with test guidelines",
+      "venue": "Environmental Science: Nano",
+      "detail": "5, 765-775"
     },
     {
       "year": 2018,
