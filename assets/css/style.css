@@ -291,6 +291,23 @@ html[lang="en"] [data-lang="ko"]{display:none !important}
   border-left:2.4px solid var(--brand-2);border-bottom:2.4px solid var(--brand-2);
   transform:rotate(-45deg);
 }
+/* 대학원 지원 문의 - 분야별 담당 연구책임자 */
+.apply-list{list-style:none;margin:0 0 4px;padding:0;display:grid;gap:10px}
+.apply-list a{
+  display:block;padding:15px 18px;border:1px solid var(--line);border-radius:12px;
+  background:var(--surface);text-decoration:none;color:inherit;
+  transition:border-color .15s, background .15s, transform .15s;
+}
+.apply-list a:hover{
+  border-color:var(--brand-2);background:var(--brand-soft);
+  transform:translateY(-2px);text-decoration:none;
+}
+.a-area{display:block;font-size:.88rem;font-weight:700;color:var(--brand);line-height:1.5}
+.a-who{display:block;font-size:.83rem;color:var(--ink-soft);margin-top:3px}
+.a-who em{font-style:normal;color:var(--muted)}
+.a-mail{display:block;font-size:.82rem;color:var(--brand-2);margin-top:5px;word-break:break-all}
+@media (prefers-color-scheme: dark){.a-area{color:var(--brand-2)}}
+
 .join-side{
   background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
   padding:26px 24px;box-shadow:var(--shadow);position:sticky;top:104px;
