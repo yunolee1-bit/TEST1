@@ -42,6 +42,22 @@
     },
     {
       "year": 2026,
+      "authors": "Park J, Kim SE, Yang H, <b>Cho NC</b>, Kim H, Shin HK",
+      "title": "Prediction of bacteria-specific drug metabolism using a cross-attention-based model",
+      "venue": "Briefings in Bioinformatics",
+      "detail": "27, bbag578",
+      "doi": "10.1093/bib/bbag578"
+    },
+    {
+      "year": 2026,
+      "authors": "<b>Lee Y</b>, Lee J, Jun Y, Lee J, Joo M, <b>Cho NC</b>, <b>Hwang SG</b>, Kang SM, Hwang KS, Lee SM, Bae MA, Cho H",
+      "title": "Reference-drug-anchored virtual screening and phenotypic evaluation for therapeutic discovery in Rett syndrome",
+      "venue": "Bulletin of the Korean Chemical Society",
+      "detail": "bkcs.70286",
+      "doi": "10.1002/bkcs.70286"
+    },
+    {
+      "year": 2026,
       "authors": "Lee S, Kim H, Kim S, <b>Seo M</b>",
       "title": "SkinCast: an AI-driven mechanistically interpretable model for predicting skin sensitization of environmentally released consumer product ingredients",
       "venue": "Environment International",
@@ -54,6 +70,14 @@
       "venue": "Signal Transduction and Targeted Therapy",
       "detail": "11, 234",
       "doi": "10.1038/s41392-026-02730-4"
+    },
+    {
+      "year": 2026,
+      "authors": "<b>Hwang SG</b>, Kang SM, Hwang SH, Lee Y, Lee S, Kwon HJ, Yu S, Kim SH, An ES, Kim SH, Kim SW, Lee HK, Kim MS, Lee SY, Prakash M, Park J, Lee G, <b>Lee Y</b>, <b>Cho NC</b>",
+      "title": "The Korea Chemical Bank: Over 25 years of national chemical infrastructure alongside KRICT's 50-year journey",
+      "venue": "Bulletin of the Korean Chemical Society",
+      "detail": "47, 1198-1212",
+      "doi": "10.1002/bkcs.70218"
     },
     {
       "year": 2025,
